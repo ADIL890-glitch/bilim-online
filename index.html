@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8"><script>try{if(!localStorage.getItem("bilimonline-current-user")&&!sessionStorage.getItem("bo-guest"))location.replace("welcome.html")}catch(e){}</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1769e0">
+  <meta name="description" content="Bilim Online — Колледж студенттеріне арналған Bilim Online білім беру платформасы.">
+  <title>Bilim Online — Колледж студенттеріне арналған білім беру платформасы</title>
+  <link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/extra.css">
+  <script src="assets/script.js" defer></script><script src="assets/extra.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Bilim Online — басты бет"><span class="brand-mark">BO</span><span>Bilim<span class="brand-accent">Online</span><small data-i18n="brandTagline">Білімге бастар жол</small></span></a>
+      <button class="mobile-menu-btn icon-button" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+      <nav class="main-nav" data-nav>
+        <a href="index.html" data-page-link="home" data-i18n="navHome">Басты бет</a>
+        <a href="courses.html" data-page-link="courses" data-i18n="navCourses">Курстар</a>
+        <a href="tests.html" data-page-link="tests" data-i18n="navTests">Тесттер</a>
+        <a href="contact.html" data-page-link="contact" data-i18n="navContact">Байланыс</a>
+      <a href="welcome.html#register" data-page-link="register">Тіркелу</a></nav>
+      <div class="header-actions">
+        <label class="sr-only" for="language-select" data-i18n="chooseLanguage">Тілді таңдаңыз</label>
+        <select id="language-select" class="language-select" aria-label="Language">
+          <option value="kk">ҚАЗ</option><option value="ru">РУС</option><option value="en">ENG</option>
+        </select>
+        <button class="theme-toggle icon-button" type="button" data-theme-toggle aria-label="Toggle dark mode"><span data-theme-icon>☾</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section college-hero">
+      <div class="college-hero-glow college-hero-glow-one" aria-hidden="true"></div>
+      <div class="college-hero-glow college-hero-glow-two" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">КОЛЛЕДЖ СТУДЕНТТЕРІНЕ АРНАЛҒАН БІЛІМ БЕРУ ОРТАСЫ</span></div>
+          <h1 data-i18n="heroTitle">Біліміңді дамыт.<br><span>Кәсіби жолыңды баста.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">Теорияны практикамен ұштастыр: бейнесабақтарды көр, күрделі тапсырмаларды орында және болашақ мамандығыңа қажет дағдыларды дамыт.</p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="courses.html"><span data-i18n="exploreCourses">Курстарды көру</span><span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="welcome.html#register"><span>Студент ретінде тіркелу</span><span>↗</span></a>
+            <a class="button button-secondary" href="tests.html"><span class="play-icon">▶</span><span data-i18n="tryQuiz">Біліміңді тексер</span></a>
+          </div>
+          <div class="hero-proof">
+            <div class="college-proof-mark" aria-hidden="true"><span>BN</span><i></i></div>
+            <p><strong data-i18n="heroCommunity">Колледж студенттеріне арналған</strong><br><span data-i18n="heroCommunitySub">теория, тәжірибе және цифрлық дағдылар бір жерде</span></p>
+          </div>
+        </div>
+
+        <div class="college-hero-visual reveal" aria-hidden="true">
+          <div class="campus-visual-grid"></div>
+          <div class="campus-visual-halo"></div>
+          <div class="campus-visual-dots campus-dots-one"></div>
+          <div class="campus-visual-dots campus-dots-two"></div>
+          <svg class="campus-illustration" viewBox="0 0 620 470" role="img" focusable="false">
+            <defs>
+              <linearGradient id="campusRoof" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6da9f4"/><stop offset="1" stop-color="#2468c8"/></linearGradient>
+              <linearGradient id="campusWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dceaff"/></linearGradient>
+              <linearGradient id="campusDoor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b72cf"/><stop offset="1" stop-color="#123f85"/></linearGradient>
+              <radialGradient id="campusAura"><stop offset="0" stop-color="#a6ceff" stop-opacity=".55"/><stop offset="1" stop-color="#a6ceff" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle class="campus-aura" cx="310" cy="216" r="190" fill="url(#campusAura)"/>
+            <circle class="campus-orbit-line" cx="310" cy="222" r="184" fill="none" stroke="#8bb8f3" stroke-width="1.5" stroke-dasharray="5 10"/>
+            <ellipse class="campus-ground-shadow" cx="310" cy="384" rx="218" ry="28" fill="#8bb8f3" opacity=".18"/>
+            <path d="M118 376 Q310 346 502 376 L545 402 Q310 435 75 402Z" fill="#d8e8fc" opacity=".78"/>
+            <path d="M266 365 L310 283 L354 365 L382 401 L238 401Z" fill="#eef5ff" opacity=".95"/>
+            <path d="M294 365 L310 328 L326 365 L345 400 L275 400Z" fill="#b9d5f6" opacity=".65"/>
+            <g class="campus-building">
+              <path d="M151 222 L310 119 L469 222 L451 239 L310 151 L169 239Z" fill="url(#campusRoof)"/>
+              <path d="M183 224 L310 145 L437 224 L437 342 L183 342Z" fill="url(#campusWall)" stroke="#a8c7ef" stroke-width="2"/>
+              <path d="M165 222 L310 132 L455 222" fill="none" stroke="#1557a9" stroke-width="5" stroke-linecap="round"/>
+              <path d="M235 190 L310 145 L385 190Z" fill="#edf5ff" stroke="#8fb5e8" stroke-width="2"/>
+              <rect x="286" y="167" width="48" height="24" rx="4" fill="#276fcb"/>
+              <path d="M293 180 H327" stroke="#dcecff" stroke-width="2" stroke-linecap="round"/>
+              <path d="M310 132 V87" stroke="#456c9d" stroke-width="3" stroke-linecap="round"/>
+              <path class="campus-flag" d="M312 89 Q330 82 350 91 L339 104 Q326 99 312 105Z" fill="#23a17b"/>
+              <path d="M198 235 H422" stroke="#b2ccee" stroke-width="2"/>
+              <g class="campus-window-group">
+                <rect class="campus-window" x="203" y="250" width="34" height="42" rx="5" fill="#84b7f0"/>
+                <rect class="campus-window" x="249" y="250" width="34" height="42" rx="5" fill="#84b7f0"/>
+                <rect class="campus-window campus-window-delay" x="337" y="250" width="34" height="42" rx="5" fill="#84b7f0"/>
+                <rect class="campus-window" x="383" y="250" width="34" height="42" rx="5" fill="#84b7f0"/>
+                <path d="M220 250 V292 M203 271 H237 M266 250 V292 M249 271 H283 M354 250 V292 M337 271 H371 M400 250 V292 M383 271 H417" stroke="#e8f3ff" stroke-width="2" opacity=".85"/>
+              </g>
+              <g class="campus-columns" fill="#b3cbed">
+                <rect x="260" y="207" width="9" height="128" rx="4"/><rect x="351" y="207" width="9" height="128" rx="4"/>
+                <rect x="250" y="204" width="29" height="7" rx="3"/><rect x="341" y="204" width="29" height="7" rx="3"/>
+                <rect x="250" y="333" width="29" height="7" rx="3"/><rect x="341" y="333" width="29" height="7" rx="3"/>
+              </g>
+              <path d="M286 342 V270 Q310 244 334 270 V342Z" fill="url(#campusDoor)"/>
+              <path d="M310 269 V342" stroke="#8fc0f5" stroke-width="2"/>
+              <circle cx="303" cy="307" r="2" fill="#f9d77c"/><circle cx="317" cy="307" r="2" fill="#f9d77c"/>
+              <path d="M176 343 H444 L458 356 H162Z" fill="#9abbe7"/>
+              <path d="M164 357 H456 L470 371 H150Z" fill="#d6e6fa" stroke="#9abbe7" stroke-width="1.4"/>
+            </g>
+            <g class="campus-tree campus-tree-left">
+              <path d="M126 353 V284" stroke="#8b6848" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="126" cy="270" r="34" fill="#5fae95"/><circle cx="105" cy="285" r="22" fill="#79c0a6"/><circle cx="147" cy="286" r="23" fill="#4c9e86"/>
+            </g>
+            <g class="campus-tree campus-tree-right">
+              <path d="M495 354 V286" stroke="#8b6848" stroke-width="9" stroke-linecap="round"/>
+              <circle cx="495" cy="270" r="34" fill="#5fae95"/><circle cx="474" cy="286" r="22" fill="#79c0a6"/><circle cx="516" cy="286" r="23" fill="#4c9e86"/>
+            </g>
+            <g class="campus-path-points" fill="#2f80e8">
+              <circle cx="84" cy="178" r="4"/><circle cx="535" cy="174" r="4"/><circle cx="500" cy="92" r="3"/><circle cx="120" cy="97" r="3"/>
+            </g>
+          </svg>
+
+          <div class="campus-chip campus-chip-lab">
+            <span class="campus-chip-symbol">&lt;/&gt;</span>
+            <span><strong data-i18n="artLabTitle">IT зертханасы</strong><small data-i18n="artLabSubtitle">Цифрлық дағдылар</small></span>
+          </div>
+          <div class="campus-chip campus-chip-project">
+            <span class="campus-chip-symbol campus-chip-symbol-gold">✦</span>
+            <span><strong data-i18n="artProjectTitle">Жобалық жұмыс</strong><small data-i18n="artProjectSubtitle">Тәжірибе арқылы үйрену</small></span>
+          </div>
+          <div class="campus-chip campus-chip-practice">
+            <span class="campus-checkmark">✓</span>
+            <span><strong data-i18n="artPracticeTitle">Практика</strong><small data-i18n="artPracticeSubtitle">Білімді қолдану</small></span>
+          </div>
+          <div class="campus-caption" data-i18n="campusCaption">БІЛІМ · ТЕХНОЛОГИЯ · КӘСІП</div>
+        </div>
+      </div>
+      <div class="hero-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="stats-strip"><div class="container stats-grid">
+      <div class="stat-item"><strong>3</strong><span data-i18n="statLanguages">оқу тілі</span></div>
+      <div class="stat-item"><strong>24/7</strong><span data-i18n="statAccess">қолжетімді оқу</span></div>
+      <div class="stat-item"><strong>6</strong><span data-i18n="statFlexible">оқу курсы</span></div>
+      <div class="stat-item"><strong>∞</strong><span data-i18n="statCuriosity">үздіксіз даму</span></div>
+    </div></section>
+
+    <section class="section section-soft" id="features">
+      <div class="container">
+        <div class="section-heading reveal"><span class="section-kicker" data-i18n="whyUs">НЕГЕ BILIMNATION?</span><h2 data-i18n="featuresTitle">Оқу енді <span>қызығырақ</span></h2><p data-i18n="featuresDescription">Мақсатыңа жетуге көмектесетін қарапайым әрі пайдалы құралдар.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><div class="feature-icon icon-indigo">⌘</div><h3 data-i18n="featureOneTitle">Құрылымды курстар</h3><p data-i18n="featureOneText">Тақырыптарды ретімен оқып, маңызды ұғымдарды мысалдар арқылы түсін.</p><a href="courses.html" class="text-link"><span data-i18n="learnMore">Толығырақ</span> <span>↗</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-cyan">⚗</div><h3 data-i18n="featureTwoTitle">Жылдам тесттер</h3><p data-i18n="featureTwoText">Біліміңді тексеріп, нәтижеңді бірден көр және қайталауды қажет ететін тақырыптарды анықта.</p><a href="tests.html" class="text-link"><span data-i18n="startTesting">Тестті бастау</span> <span>↗</span></a></article>
+          <article class="feature-card reveal"><div class="feature-icon icon-amber">↗</div><h3 data-i18n="featureThreeTitle">Өзіңе ыңғайлы оқу</h3><p data-i18n="featureThreeText">Күн тәртібіңе сай оқы. Қарапайым интерфейс оқу процесіне назар аударуға көмектеседі.</p><a href="courses.html" class="text-link"><span data-i18n="choosePath">Бағытты таңдау</span> <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section home-cta-section"><div class="container"><div class="home-cta reveal"><div><span class="section-kicker" data-i18n="readyToStart">БАСТАУҒА ДАЙЫНСЫҢ БА?</span><h2 data-i18n="ctaTitle">Келесі жетістігіңе бүгін қадам жаса.</h2><p data-i18n="ctaText">Өзіңе қызық тақырыпты таңдап, білім жолыңды баста.</p></div><a class="button button-light" href="courses.html"><span data-i18n="findCourse">Өз курсыңды тап</span><span>→</span></a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">BO</span><span>Bilim<span class="brand-accent">Online</span><small data-i18n="brandTagline">Білімге бастар жол</small></span></a><p data-i18n="footerText">Білім — болашаққа салынған инвестиция.</p><span class="copyright">© <span data-year></span> Bilim Online</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

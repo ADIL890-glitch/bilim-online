@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="kk">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1769e0"><meta name="description" content="Bilim Online білімді тексеруге арналған интерактивті тесттері"><title>Тесттер — Bilim Online</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/extra.css"><script src="assets/script.js" defer></script><script src="assets/extra.js" defer></script></head>
+<body data-page="tests">
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="Bilim Online — басты бет"><span class="brand-mark">BO</span><span>Bilim<span class="brand-accent">Online</span><small data-i18n="brandTagline">Білімге бастар жол</small></span></a>
+    <button class="mobile-menu-btn icon-button" type="button" aria-label="Open navigation" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+    <nav class="main-nav" data-nav><a href="index.html" data-page-link="home" data-i18n="navHome">Басты бет</a><a href="courses.html" data-page-link="courses" data-i18n="navCourses">Курстар</a><a href="tests.html" data-page-link="tests" data-i18n="navTests">Тесттер</a><a href="contact.html" data-page-link="contact" data-i18n="navContact">Байланыс</a><a href="welcome.html#register" data-page-link="register">Тіркелу</a></nav>
+    <div class="header-actions"><label class="sr-only" for="language-select" data-i18n="chooseLanguage">Тілді таңдаңыз</label><select id="language-select" class="language-select" aria-label="Language"><option value="kk">ҚАЗ</option><option value="ru">РУС</option><option value="en">ENG</option></select><button class="theme-toggle icon-button" type="button" data-theme-toggle aria-label="Toggle dark mode"><span data-theme-icon>☾</span></button></div>
+  </div></header>
+  <main>
+    <section class="page-hero"><div class="container page-hero-inner"><div><div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="testsEyebrow">БІЛІМІҢДІ ТЕКСЕР</span></div><h1 data-i18n="testsTitle">Кішкентай тест, <span>үлкен нәтиже</span></h1><p data-i18n="testsLead">5 сұраққа жауап беріп, біліміңді тексер. Әр жауаптан кейін түсіндірме аласың.</p></div><div class="page-hero-illustration quiz-hero-symbol" aria-hidden="true"><span>?</span><i>✓</i><b>✦</b></div></div></section>
+    <section class="section quiz-section"><div class="container quiz-layout">
+      <aside class="quiz-intro"><div class="quiz-mark">BN<span>·</span></div><span class="section-kicker" data-i18n="miniChallenge">ШАҒЫН БІЛІМ СЫНАҒЫ</span><h2 data-i18n="quizAsideTitle">Өзіңе сеніп, байқап көр!</h2><p data-i18n="quizAsideText">Асықпай ойлан. Қате жауап та — жаңа нәрсе үйренудің бір жолы.</p><div class="quiz-info-row"><span class="info-icon">◷</span><span data-i18n="fiveQuestions">5 сұрақ</span></div><div class="quiz-info-row"><span class="info-icon">◎</span><span data-i18n="instantFeedback">Жедел түсіндірме</span></div><div class="quiz-info-row"><span class="info-icon">☆</span><span data-i18n="noPressure">Баға қойылмайды</span></div></aside>
+      <section class="quiz-card" aria-label="Interactive quiz" data-quiz>
+        <div class="quiz-card-top"><span class="quiz-topic" data-i18n="generalKnowledge">ЖАЛПЫ БІЛІМ</span><span class="quiz-counter" data-quiz-counter>1 / 5</span></div>
+        <div class="quiz-progress-track"><span data-quiz-progress></span></div>
+        <div data-quiz-content>
+          <h2 class="quiz-question" data-quiz-question>Қазақстанның астанасы қай қала?</h2>
+          <div class="quiz-options" data-quiz-options></div>
+          <div class="quiz-feedback" data-quiz-feedback hidden></div>
+          <div class="quiz-actions"><span class="quiz-hint" data-i18n="selectAnswer">Бір дұрыс жауапты таңда</span><button class="button button-primary" type="button" data-quiz-next disabled><span data-i18n="checkAnswer">Жауапты тексеру</span><span>→</span></button></div>
+        </div>
+        <div class="quiz-result" data-quiz-result hidden><div class="result-medal">★</div><span class="section-kicker" data-i18n="quizComplete">ТЕСТ АЯҚТАЛДЫ</span><h2 data-result-title>Тамаша жұмыс!</h2><p data-result-copy>Нәтижең дайын.</p><div class="result-score"><strong data-result-score>0/5</strong><span data-i18n="yourScore">Сенің нәтижең</span></div><button class="button button-primary" type="button" data-quiz-restart><span data-i18n="tryAgain">Қайта өту</span><span>↻</span></button></div>
+      </section>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">BO</span><span>Bilim<span class="brand-accent">Online</span><small data-i18n="brandTagline">Білімге бастар жол</small></span></a><p data-i18n="footerText">Білім — болашаққа салынған инвестиция.</p><span class="copyright">© <span data-year></span> Bilim Online</span></div></footer>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body></html>

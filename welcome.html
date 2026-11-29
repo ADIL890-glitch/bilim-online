@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#1769e0">
+<meta name="description" content="Bilim Online — колледж студенттеріне арналған білім беру платформасына кіру және тіркелу">
+<title>Кіру және тіркелу — Bilim Online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap">
+<style>
+:root{--blue:#1769e0;--ink:#142846;--muted:#64748b;--line:#dce6f3;--bg:#f4f8ff;--card:#fff;--field:#fbfdff;--ok:#13834c;--bad:#c34b4b}
+@media(prefers-color-scheme:dark){:root{--ink:#eef4fc;--muted:#9fb3cc;--line:#2b4260;--bg:#0f1c2e;--card:#172940;--field:#102137}}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{font-family:'Inter',system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);display:grid;grid-template-columns:1.05fr minmax(380px,.95fr);min-height:100vh}
+.aside{position:relative;overflow:hidden;color:#fff;padding:48px 56px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 15% 10%,#4c97f2 0,transparent 45%),linear-gradient(150deg,#1769e0,#0f3f91)}
+.aside:before,.aside:after{content:"";position:absolute;border:1px dashed #ffffff55;border-radius:50%;animation:spin 40s linear infinite}
+.aside:before{width:520px;height:520px;right:-190px;bottom:-170px}.aside:after{width:300px;height:300px;right:-60px;bottom:-40px;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px;color:inherit;text-decoration:none;position:relative;z-index:1}
+.mark{width:44px;height:44px;border-radius:13px;background:#fff;color:var(--blue);display:grid;place-items:center;font-weight:900;letter-spacing:-2px}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.pitch{position:relative;z-index:1;max-width:520px}
+.pitch h1{font-size:clamp(32px,3.6vw,50px);line-height:1.1;margin:0 0 16px}.pitch h1 span{color:#a9d0ff}
+.pitch>p{font-size:17px;line-height:1.7;opacity:.92;margin:0 0 26px}
+.points{list-style:none;padding:0;margin:0;display:grid;gap:13px}
+.points li{display:flex;gap:12px;align-items:center;font-weight:600}
+.points li:before{content:"✓";flex:none;width:26px;height:26px;border-radius:50%;background:#ffffff2e;display:grid;place-items:center;font-size:14px}
+.stats{position:relative;z-index:1;display:flex;gap:34px;flex-wrap:wrap}
+.stats b{display:block;font-size:30px}.stats span{font-size:13px;opacity:.85}
+main{display:grid;place-items:center;padding:36px 24px}
+.card{width:100%;max-width:440px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px 32px;box-shadow:0 24px 64px #173b6820;animation:rise .6s both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+.m-brand{display:none}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--bg);border-radius:14px;padding:5px;margin-bottom:24px}
+.tabs button{border:0;background:none;padding:11px;border-radius:10px;font:inherit;font-weight:800;color:var(--muted);cursor:pointer;transition:.25s}
+.tabs button[aria-selected=true]{background:var(--card);color:var(--blue);box-shadow:0 4px 14px #173b6818}
+h1,h2,.brand{font-family:'Manrope','Inter',sans-serif}h2{margin:0 0 4px;font-size:26px}.sub{margin:0 0 20px;color:var(--muted);line-height:1.5}
+form{display:grid;gap:14px}[hidden]{display:none!important}
+label{display:grid;gap:6px;font-size:13px;font-weight:750}
+input,select{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;background:var(--field);color:var(--ink);font:inherit;font-weight:400}
+input:focus,select:focus{outline:3px solid #1769e028;border-color:var(--blue)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pw{position:relative}.pw input{padding-right:46px}
+.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;background:none;cursor:pointer;font-size:17px;color:var(--muted)}
+.meter{height:6px;border-radius:6px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;width:0;transition:.3s}
+.hint{font-size:12px;color:var(--muted);font-weight:600}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:13px;color:var(--muted);line-height:1.5}.check input{width:18px;margin-top:2px}
+.btn{border:0;border-radius:13px;padding:14px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;color:#fff;background:linear-gradient(135deg,#1769e0,#3b8cf0);box-shadow:0 12px 26px #1769e040;transition:.25s}
+.btn:hover{transform:translateY(-2px)}.btn:disabled{opacity:.6;cursor:wait}
+.ghost{background:none;color:var(--blue);border:1px solid var(--line);box-shadow:none}
+.msg{min-height:20px;margin:0;font-weight:700;font-size:14px}.msg.bad{color:var(--bad)}.msg.ok{color:var(--ok)}
+.or{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:12px;font-weight:700;margin:4px 0}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.link{background:none;border:0;color:var(--blue);font:inherit;font-weight:700;font-size:13px;cursor:pointer;justify-self:end;padding:0}.demo{margin:18px 0 0;font-size:12px;color:var(--muted);line-height:1.6;text-align:center}
+@media(max-width:900px){body{grid-template-columns:1fr}.aside{display:none}.m-brand{display:flex;align-items:center;gap:10px;justify-content:center;margin-bottom:20px;font-weight:800;font-size:20px;color:var(--ink)}.m-brand .mark{background:var(--blue);color:#fff;width:38px;height:38px}.card{padding:26px 20px}.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<section class="aside" aria-hidden="false">
+  <a class="brand" href="welcome.html"><span class="mark">BO</span><span>Bilim<span style="color:#a9d0ff">Online</span><small>Колледжге арналған білім платформасы</small></span></a>
+  <div class="pitch">
+    <h1>Біліміңді дамыт.<br><span>Кәсіби жолыңды баста.</span></h1>
+    <p>Теорияны практикамен ұштастыр: курстарды оқы, күрделі тапсырмаларды орында және болашақ мамандығыңа қажет дағдыларды дамыт.</p>
+    <ul class="points"><li>4 деңгейлі оқу курстары: негізден кәсіби жобаға дейін</li><li>Жылдам тесттер және жедел түсіндірме</li><li>Оқу прогресін бақылау және аяқталған курсқа сертификат</li></ul>
+  </div>
+  <div class="stats"><div><b>4</b><span>оқу курсы</span></div><div><b>3</b><span>оқу тілі</span></div><div><b>24/7</b><span>қолжетімді оқу</span></div></div>
+</section>
+
+<main>
+  <div class="card">
+    <div class="m-brand"><span class="mark">BO</span><span>Bilim Online</span></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" id="t-login" aria-selected="true">Кіру</button><button type="button" role="tab" id="t-reg" aria-selected="false">Тіркелу</button></div>
+
+    <form id="f-login" novalidate>
+      <div><h2>Қайта оралуың құтты болсын!</h2><p class="sub">Оқуды жалғастыру үшін аккаунтыңа кір.</p></div>
+      <label>Электрондық пошта<input name="email" type="email" autocomplete="email" required placeholder="student@example.com"></label>
+      <label>Құпиясөз<div class="pw"><input name="password" type="password" autocomplete="current-password" required placeholder="Құпиясөзіңді енгіз"><button class="eye" type="button" aria-label="Құпиясөзді көрсету">👁</button></div></label>
+      <p class="msg" aria-live="polite"></p>
+      <button class="link" type="button" id="forgot">Құпиясөзді ұмыттың ба?</button>
+      <button class="btn" type="submit">Кіру →</button>
+      <button class="btn ghost" type="button" id="gbtn">Google арқылы кіру</button>
+    </form>
+
+    <form id="f-reg" novalidate hidden>
+      <div><h2>Студент ретінде тіркел</h2><p class="sub">Бір минутта жеке оқу профиліңді жаса.</p></div>
+      <label>Аты-жөні<input name="name" autocomplete="name" required minlength="2" placeholder="Аты-жөніңіз"></label>
+      <label>Электрондық пошта<input name="email" type="email" autocomplete="email" required placeholder="student@example.com"></label>
+      <div class="row"><label>Колледж атауы<input name="college" required placeholder="Колледж атауы"></label><label>Мамандығы<input name="specialty" required placeholder="Мамандығыңыз"></label></div>
+      <label>Оқу курсын таңда<select name="course" required><option value="">Курсты таңдаңыз</option><option>1-курс — Цифрлық сауаттылық</option><option>2-курс — Веб-дизайн негіздері</option><option>3-курс — JavaScript бағдарламалау</option><option>4-курс — Деректер қоры және веб-жоба</option></select></label>
+      <label>Құпиясөз<div class="pw"><input name="password" type="password" autocomplete="new-password" required minlength="6" placeholder="Кемінде 6 таңба"><button class="eye" type="button" aria-label="Құпиясөзді көрсету">👁</button></div></label>
+      <div><div class="meter"><i></i></div><span class="hint">Құпиясөз беріктігі: —</span></div>
+      <label class="check"><input type="checkbox" name="terms" required><span>Оқу платформасының ережелерімен келісемін</span></label>
+      <p class="msg" aria-live="polite"></p>
+      <button class="btn" type="submit">Тіркелу →</button>
+    </form>
+
+    <div class="or">немесе</div>
+    <button class="btn ghost" type="button" id="guest" style="width:100%">Қонақ ретінде жалғастыру</button>
+    <p class="demo">Демо-нұсқа: аккаунт деректері тек осы браузерде сақталады. Құпиясөз ашық күйде сақталмайды.</p>
+  </div>
+</main>
+
+<script>
+(()=>{
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const R=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const W=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const q=new URLSearchParams(location.search);
+try{
+  if(q.get('logout')){localStorage.removeItem('bilimonline-current-user');sessionStorage.removeItem('bo-guest');window.BO_LOGOUT=1;history.replaceState(null,'','welcome.html');}
+  else if(localStorage.getItem('bilimonline-current-user'))location.replace('index.html');
+}catch(e){}
+// cyrb53 — демо үшін детерминді хэш (нақты қауіпсіздік үшін backend қажет)
+const hash=(s)=>{let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<s.length;i++){const c=s.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);return(4294967296*(2097151&h2)+(h1>>>0)).toString(16)};
+const H=(email,pw)=>hash('bo:'+email.toLowerCase()+':'+pw);
+const AUTH='bo-auth-users';
+const login=$('#f-login'),reg=$('#f-reg'),tl=$('#t-login'),tr=$('#t-reg');
+function tab(isLogin){login.hidden=!isLogin;reg.hidden=isLogin;tl.setAttribute('aria-selected',isLogin);tr.setAttribute('aria-selected',!isLogin);}
+tl.onclick=()=>tab(true);tr.onclick=()=>tab(false);
+if(location.hash==='#register')tab(false);
+$$('.eye').forEach(b=>b.onclick=()=>{const i=$('input',b.parentElement);i.type=i.type==='password'?'text':'password';});
+const say=(f,t,c)=>{const m=$('.msg',f);m.textContent=t;m.className='msg '+(c||'');};
+const enter=u=>{localStorage.setItem('bilimonline-current-user',JSON.stringify({name:u.name,email:u.email,college:u.college,specialty:u.specialty,course:u.course}));location.href='index.html';};
+
+const FB=()=>window.BO_AUTH,EX='bo-profile-extra';
+const fail=(f,err,fallback)=>say(f,FB()&&err&&err.code?FB().msg(err):fallback,'bad');
+login.addEventListener('submit',async e=>{
+  e.preventDefault();if(!login.reportValidity())return;
+  const d=Object.fromEntries(new FormData(login)),em=d.email.trim();
+  try{
+    let u;
+    if(FB()){u=await FB().login(em,d.password);Object.assign(u,R(EX,{})[em.toLowerCase()]||{});}
+    else{u=R(AUTH,[]).find(y=>y.email===em.toLowerCase());if(!u||u.hash!==H(em,d.password))throw new Error('bad');}
+    say(login,'Сәтті! Платформаға өтудесің…','ok');setTimeout(()=>enter(u),500);
+  }catch(err){fail(login,err,'Электрондық пошта немесе құпиясөз қате.');}
+});
+$('#gbtn').onclick=async()=>{
+  if(!FB()){say(login,'Google кіру үшін Firebase қосу керек (assets/firebase-config.js).','bad');return;}
+  try{const u=await FB().google();Object.assign(u,R(EX,{})[u.email.toLowerCase()]||{});enter(u);}catch(err){fail(login,err,'Қате орын алды.');}
+};
+$('#forgot').onclick=async()=>{
+  const em=$('[name=email]',login).value.trim();
+  if(!em){say(login,'Алдымен электрондық поштаңды енгіз.','bad');return;}
+  if(!FB()){say(login,'Құпиясөзді қалпына келтіру үшін Firebase қосу керек.','bad');return;}
+  try{await FB().reset(em);say(login,'Қалпына келтіру хаты жіберілді. Поштаңды тексер.','ok');}catch(err){fail(login,err,'Қате орын алды.');}
+};
+
+const pw=$('[name=password]',reg),meter=$('.meter i',reg),hint=$('.hint',reg);
+pw.addEventListener('input',()=>{const v=pw.value;let s=0;if(v.length>=6)s++;if(v.length>=10)s++;if(/[A-ZА-ЯӘІҢҒҮҰҚӨҺ]/.test(v)&&/[a-zа-яәіңғүұқөһ]/.test(v))s++;if(/\d/.test(v)&&/[^\w\s]/.test(v))s++;
+  const L=[['—','0%','#dce6f3'],['Әлсіз','25%','#c34b4b'],['Орташа','50%','#e0a321'],['Жақсы','75%','#3b8cf0'],['Өте мықты','100%','#13834c']][v?Math.max(s,1):0];
+  hint.textContent='Құпиясөз беріктігі: '+L[0];meter.style.width=L[1];meter.style.background=L[2];});
+
+reg.addEventListener('submit',async e=>{
+  e.preventDefault();if(!reg.reportValidity())return;
+  const d=Object.fromEntries(new FormData(reg)),email=d.email.trim().toLowerCase(),name=d.name.trim();
+  const ex={college:d.college.trim(),specialty:d.specialty.trim(),course:d.course};
+  try{
+    let u;
+    if(FB()){u=await FB().register(email,d.password,name);const m=R(EX,{});m[email]=ex;W(EX,m);Object.assign(u,ex);}
+    else{
+      const users=R(AUTH,[]);if(users.some(x=>x.email===email)){say(reg,'Бұл электрондық пошта бұрын тіркелген. «Кіру» бөліміне өт.','bad');return;}
+      u={name,email,...ex,hash:H(email,d.password),createdAt:new Date().toISOString()};users.push(u);W(AUTH,users);
+    }
+    const old=R('bilimonline-users',[]);old.push({name,email,...ex,createdAt:new Date().toISOString()});W('bilimonline-users',old);
+    say(reg,'Тіркелу сәтті аяқталды! Платформаға өтудесің…','ok');setTimeout(()=>enter(u),700);
+  }catch(err){fail(reg,err,'Қате орын алды. Қайталап көр.');}
+});
+
+$('#guest').onclick=()=>{try{sessionStorage.setItem('bo-guest','1')}catch(e){}location.href='index.html';};
+})();
+</script>
+<script src="assets/firebase-config.js"></script>
+<script type="module">
+const c=window.BO_FIREBASE;
+if(c&&c.apiKey){
+  const V='10.12.2',B='https://www.gstatic.com/firebasejs/'+V+'/';
+  const [{initializeApp},A]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js')]);
+  const auth=A.getAuth(initializeApp(c));
+  const U=u=>({name:u.displayName||u.email.split('@')[0],email:u.email});
+  const M={'auth/invalid-credential':'Электрондық пошта немесе құпиясөз қате.','auth/email-already-in-use':'Бұл электрондық пошта бұрын тіркелген.','auth/weak-password':'Құпиясөз тым қарапайым (кемінде 6 таңба).','auth/invalid-email':'Электрондық пошта мекенжайы қате.','auth/popup-closed-by-user':'Google терезесі жабылды.','auth/network-request-failed':'Интернет байланысы жоқ.','auth/too-many-requests':'Тым көп әрекет. Кейінірек қайталап көр.','auth/unauthorized-domain':'Бұл домен Firebase-те рұқсат етілмеген (Authentication → Settings → Authorized domains).'};
+  window.BO_AUTH={
+    async login(e,p){return U((await A.signInWithEmailAndPassword(auth,e,p)).user)},
+    async register(e,p,n){const r=await A.createUserWithEmailAndPassword(auth,e,p);await A.updateProfile(r.user,{displayName:n});return{name:n,email:e}},
+    async google(){return U((await A.signInWithPopup(auth,new A.GoogleAuthProvider())).user)},
+    async reset(e){await A.sendPasswordResetEmail(auth,e)},
+    msg(err){return M[err.code]||'Қате орын алды. Қайталап көр.'}
+  };
+  if(window.BO_LOGOUT)A.signOut(auth);
+}
+</script>
+</body>
+</html>
